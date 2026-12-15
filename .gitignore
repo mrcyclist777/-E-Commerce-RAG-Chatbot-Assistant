@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & uv
+.venv/
+venv/
+ENV/
+env/
+.uv/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Vector database & local knowledge artifacts
+chroma_db/
+*.sqlite3
+*.db
+
+# Logs & OS / IDE files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build / test caches
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/

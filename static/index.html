@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoGadżet - Sklep z Elektroniką</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Nagłówek -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <i class="fas fa-bolt"></i>
+                <span>NeoGadżet</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#products">Produkty</a></li>
+                <li><a href="#promos">Promocje</a></li>
+                <li><a href="#delivery">Dostawa</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="icon-btn"><i class="fas fa-search"></i></button>
+                <button class="icon-btn"><i class="fas fa-shopping-cart"></i></button>
+                <button class="btn-primary">Zaloguj się</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-badge">🔥 Nowości 2026</span>
+            <h1>Elektronika, która <span class="highlight">zmienia</span> życie</h1>
+            <p>Odkryj najnowsze gadżety, słuchawki, kamery i smart home. Darmowa dostawa od 199 zł i 14 dni na zwrot.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary btn-large">Przeglądaj produkty</button>
+                <button class="btn-secondary btn-large">Sprawdż promocje</button>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card">
+                <i class="fas fa-headphones-alt"></i>
+                <span>AeroSound X2</span>
+                <small>ANC | 8h pracy</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kategorie -->
+    <section class="categories">
+        <h2>Popularne Kategorie</h2>
+        <div class="categories-grid">
+            <div class="category-card">
+                <i class="fas fa-headphones"></i>
+                <span>Audio</span>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-video"></i>
+                <span>Kamery</span>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-wifi"></i>
+                <span>Sieć</span>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-watch"></i>
+                <span>Wearables</span>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-laptop"></i>
+                <span>Komputery</span>
+            </div>
+            <div class="category-card">
+                <i class="fas fa-home"></i>
+                <span>Smart Home</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produkty -->
+    <section id="products" class="products">
+        <h2>Polecane Produkty</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <i class="fas fa-headphones"></i>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Audio</span>
+                    <h3>AeroSound X2</h3>
+                    <p>ANC, 8h pracy, ładowanie Qi</p>
+                    <div class="product-price">
+                        <span class="price">299 zł</span>
+                        <button class="btn-add"><i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <i class="fas fa-video"></i>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Smart Home</span>
+                    <h3>HomeCam Mini 2K</h3>
+                    <p>2K, wykrywanie ruchu, tryb nocny</p>
+                    <div class="product-price">
+                        <span class="price">349 zł</span>
+                        <button class="btn-add"><i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <i class="fas fa-wifi"></i>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Sieć</span>
+                    <h3>WiLink AX1800</h3>
+                    <p>Wi-Fi 6, AX1800, MU-MIMO</p>
+                    <div class="product-price">
+                        <span class="price">449 zł</span>
+                        <button class="btn-add"><i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <i class="fas fa-watch"></i>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Wearables</span>
+                    <h3>FitTime Pro</h3>
+                    <p>GPS, pulsometr 24/7, 10 dni</p>
+                    <div class="product-price">
+                        <span class="price">599 zł</span>
+                        <button class="btn-add"><i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Korzyści -->
+    <section class="benefits">
+        <div class="benefit-item">
+            <i class="fas fa-truck"></i>
+            <h4>Darmowa dostawa</h4>
+            <p>Od 199 zł</p>
+        </div>
+        <div class="benefit-item">
+            <i class="fas fa-undo"></i>
+            <h4>14 dni na zwrot</h4>
+            <p>Bez podawania przyczyny</p>
+        </div>
+        <div class="benefit-item">
+            <i class="fas fa-shield-alt"></i>
+            <h4>Gwarancja</h4>
+            <p>24 miesiące</p>
+        </div>
+        <div class="benefit-item">
+            <i class="fas fa-headset"></i>
+            <h4>Wsparcie 24/7</h4>
+            <p>Pomoc online</p>
+        </div>
+    </section>
+
+
+    <!-- Stopka -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>NeoGadżet</h4>
+                <p>Twój sklep z elektroniką użytkową i gadżetami.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Obsługa klienta</h4>
+                <ul>
+                    <li><a href="#">Dostawa i płatność</a></li>
+                    <li><a href="#">Zwroty i reklamacje</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Kontakt</h4>
+                <p>pomoc@neogadzet.example</p>
+                <p>pon-pt 09:00-17:00</p>
+            </div>
+        </div>
+        <p class="footer-bottom">&copy; 2026 NeoGadżet Sp. z o.o. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+
+        <!-- Stopka -->
+        <div class="chat-footer">
+            <span>Asystent AI • <a href="#">pomoc@neogadzet.example</a></span>
+        </div>
+    </div>
+
+<style>
+  #rag-chat-toggle {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 9999;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 999px;
+    background: #111827;
+    color: #ffffff;
+    font-family: sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  }
+  #rag-chat-panel {
+    position: fixed;
+    right: 20px;
+    bottom: 76px;
+    z-index: 9999;
+    display: none;
+    flex-direction: column;
+    width: 360px;
+    max-width: calc(100vw - 40px);
+    height: 460px;
+    background: #ffffff;
+    color: #111827;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+    font-family: sans-serif;
+    overflow: hidden;
+  }
+  #rag-chat-panel.open { display: flex; }
+  #rag-chat-header {
+    padding: 12px 16px;
+    background: #111827;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  #rag-chat-messages {
+    flex: 1;
+    padding: 12px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+  }
+  .rag-msg {
+    padding: 8px 12px;
+    border-radius: 10px;
+    max-width: 85%;
+    line-height: 1.4;
+    white-space: pre-wrap;
+  }
+  .rag-msg.user { align-self: flex-end; background: #111827; color: #ffffff; }
+  .rag-msg.bot { align-self: flex-start; background: #f3f4f6; color: #111827; }
+  #rag-chat-form {
+    display: flex;
+    gap: 8px;
+    padding: 10px;
+    border-top: 1px solid #e5e7eb;
+  }
+  #rag-chat-input {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+  }
+  #rag-chat-send {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #111827;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 14px;
+  }
+</style>
+
+<button id="rag-chat-toggle" type="button">Zapytaj asystenta</button>
+
+<div id="rag-chat-panel" role="dialog" aria-label="Czat obsługi klienta">
+  <div id="rag-chat-header">Asystent sklepu</div>
+  <div id="rag-chat-messages">
+    <div class="rag-msg bot">Cześć! Pomogę w pytaniach o ofertę, wysyłkę i zwroty na podstawie bazy sklepu.</div>
+  </div>
+  <form id="rag-chat-form">
+    <input id="rag-chat-input" type="text" placeholder="Wpisz pytanie..." autocomplete="off" required />
+    <button id="rag-chat-send" type="submit">Wyślij</button>
+  </form>
+</div>
+
+<script>
+
+  const chatHistory = [];
+
+  const toggleBtn = document.getElementById("rag-chat-toggle");
+  const panel = document.getElementById("rag-chat-panel");
+  const form = document.getElementById("rag-chat-form");
+  const input = document.getElementById("rag-chat-input");
+  const sendBtn = document.getElementById("rag-chat-send");
+  const messagesEl = document.getElementById("rag-chat-messages");
+
+  toggleBtn.addEventListener("click", () => {
+    panel.classList.toggle("open");
+    if (panel.classList.contains("open")) input.focus();
+  });
+
+  function appendMessage(text, role) {
+    const div = document.createElement("div");
+    div.className = `rag-msg ${role}`;
+    div.textContent = text;
+    messagesEl.appendChild(div);
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+    return div;
+  }
+
+ form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const text = input.value.trim();
+  if (!text) return;
+
+  appendMessage(text, "user");
+  input.value = "";
+  input.disabled = true;
+  sendBtn.disabled = true;
+  const loadingMsg = appendMessage("Szukam w bazie wiedzy...", "bot");
+
+  try {
+    const res = await fetch("/api/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        message: text,
+        history: chatHistory.slice(-6), 
+      }),
+    });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+    loadingMsg.textContent = data.reply;
+
+    chatHistory.push({ role: "user", content: text });
+    chatHistory.push({ role: "assistant", content: data.reply });
+  } catch (err) {
+    loadingMsg.textContent = "Wystąpił błąd połączenia z asystentem. Spróbuj ponownie.";
+  } finally {
+    input.disabled = false;
+    sendBtn.disabled = false;
+    input.focus();
+  }
+});
+</script>
+</body>
+</html>
