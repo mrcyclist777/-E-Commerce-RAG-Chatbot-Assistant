@@ -14,10 +14,24 @@ Backend (FastAPI & RAG Pipeline)
    python -m venv .venv
    source .venv/Scripts/activate # or: source .venv/bin/activate on Linux/macOS
 
-2. Install dependencies:
-   uv pip install fastapi "uvicorn[standard]" python-dotenv langchain-chroma langchain-google-genai langchain-text-splitters
+2. Create a `requirements.in` file containing the project's direct dependencies:
 
-   # or: pip install -r requirements.txt
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+langchain-core
+langchain-chroma
+langchain-google-genai
+langchain-text-splitters
+
+Then, generate a file specifying the exact versions of these libraries:
+
+# uv pip compile requirements.in -o requirements.txt
+
+You can then install the project on another computer using a single command:
+
+# uv pip install -r requirements.txt
 
 3. Create a `.env` file with your API key:
    GOOGLE_API_KEY=your_google_api_key_here
