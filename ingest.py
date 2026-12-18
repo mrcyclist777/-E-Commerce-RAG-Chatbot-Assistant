@@ -6,19 +6,20 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 load_dotenv()
 
-DATA_PATH = Path("data/knowledge_base_for_RAG.txt")
-PERSIST_DIR = "chroma_db"
-COLLECTION_NAME = "Chatbot_RAG"
-EMBEDDING_MODEL = "gemini-embedding-2-preview"  
-
+from config import (
+    DATA_PATH,
+    PERSIST_DIR,
+    COLLECTION_NAME,
+    EMBEDDING_MODEL,
+)
 
 def build_vector_store() -> None:
     raw_text = DATA_PATH.read_text(encoding="utf-8")
 
     splitter = RecursiveCharacterTextSplitter(
-    chunk_size=1200,
-    chunk_overlap=200,
-    separators=["\n\n", "\n", ". ", " ", ""],
+        chunk_size=1200,
+        chunk_overlap=200,
+        separators=["\n\n", "\n", ". ", " ", ""],
     )
     docs = splitter.create_documents(
         texts=[raw_text],
@@ -26,9 +27,16 @@ def build_vector_store() -> None:
     )
 
     embeddings = GoogleGenerativeAIEmbeddings(model=EMBEDDING_MODEL)
+
+    document_ids = [
+        f"{DATA_PATH.name}:{index}"
+        for index in range(len(docs))
+    ]
+
     Chroma.from_documents(
         documents=docs,
         embedding=embeddings,
+        ids=document_ids,
         collection_name=COLLECTION_NAME,
         persist_directory=PERSIST_DIR,
     )
